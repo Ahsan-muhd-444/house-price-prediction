@@ -13,6 +13,13 @@ pip install "amesml[plots] @ git+https://github.com/Ahsan-muhd-444/house-price-p
 
 Extras can be combined: `pip install "amesml[api,plots] @ git+https://github.com/Ahsan-muhd-444/house-price-prediction@v0.1.1"`.
 
+The `boosting` extra (the `xgboost` and `lightgbm` models) is newer than
+v0.1.1. Until the next release, install it from `main`:
+
+```bash
+pip install "amesml[boosting] @ git+https://github.com/Ahsan-muhd-444/house-price-prediction@main"
+```
+
 ## From a release wheel
 
 Every [GitHub release](https://github.com/Ahsan-muhd-444/house-price-prediction/releases)
@@ -54,6 +61,7 @@ download it automatically the first time if you leave the option out.
 |---|---|---|
 | `api` | FastAPI, uvicorn, pydantic | `amesml serve` and `amesml.api` |
 | `plots` | matplotlib | `amesml plots` and `amesml.plots` |
+| `boosting` | XGBoost, LightGBM | `model: xgboost` and `model: lightgbm` |
 | `notebook` | Jupyter, matplotlib, seaborn | the original notebook |
 | `test` | pytest and the above | running the test suite |
 | `dev` | linters, type checker, build tools | contributing |
